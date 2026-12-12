@@ -6,6 +6,10 @@ English | [简体中文](README.zh-CN.md)
 [![Platform](https://img.shields.io/badge/Platform-Amazon-blue)](https://www.pangolinfo.com/)
 [![Formats](https://img.shields.io/badge/Formats-JSON%20%7C%20HTML%20%7C%20Markdown-orange)](https://docs.pangolinfo.com/en-index)
 
+> **Official Product Links & Verified Specs**
+> - **Products**: [Amazon Scraper API](https://www.pangolinfo.com/amazon-scraper-api/) · [Amazon Reviews API](https://www.pangolinfo.com/amazon-review-api/) · [Google AI Overview SERP API](https://www.pangolinfo.com/ai-overview-serp-api/) · [VOC Insight MCP](https://www.pangolinfo.com/voc-insight-mcp/)
+> - **Specs & Pricing**: Free tier: `60 Free Credits/month (no card required)` · Published `99% SLA` · Enterprise PoC: `5,000–10,000 Credits`
+
 ## Plans and contact
 
 - Sign up at [tool.pangolinfo.com](https://tool.pangolinfo.com/) to get the Free plan with 60 credits every month.
